@@ -11,7 +11,7 @@
 
 아이템 | 작업 중인 저장소(+브랜치) URL | 작업 시작일 (YYYY-MM-DD)
 ---|---|---
-Chapter 1 (내용 없음) | https://github.com/anvatar/welc-201507/tree/chapter1-anvatar | 2015-06-26
+Chapter 1 | | 
 Chapter 2 (내용 없음) | | 
 Chapter 3 (내용 없음) | | 
 Chapter 4 (내용 없음) | | 
