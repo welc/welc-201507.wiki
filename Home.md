@@ -15,7 +15,7 @@ Chapter 1 | |
 Chapter 2 | | 
 Chapter 3 | | 
 Chapter 4 | | 
-Chapter 5 (내용 없음) | https://github.com/welc/welc-201507/tree/chapter05-anvatar | 2015-07-17
+Chapter 5 | | 
 Chapter 6 (내용 없음) | | 
 Chapter 7 (내용 없음) | | 
 Chapter 8 (내용 없음) | | 
