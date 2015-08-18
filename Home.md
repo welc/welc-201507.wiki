@@ -43,7 +43,7 @@ Chapter 25 - Expose Static Method (내용 없음) | |
 Chapter 25 - Extract and Override Call (내용 없음) | |
 Chapter 25 - Extract and Override Factory Method (내용 없음) | |
 Chapter 25 - Extract and Override Getter (내용 없음) | |
-Chapter 25 - Extract Implementer (내용 없음) | |
+Chapter 25 - Extract Implementer (내용 없음) | https://github.com/welc/welc-201507/tree/extract-implementer-anvatar | 2015-08-18
 Chapter 25 - Extract Interface (내용 없음) | |
 Chapter 25 - Introduce Instance Delegator (내용 없음) | |
 Chapter 25 - Introduce Static Setter (내용 없음) | |
