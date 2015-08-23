@@ -19,7 +19,7 @@ Chapter 5 | |
 Chapter 6 | | 
 Chapter 7 (내용 없음) | | 
 Chapter 8 (내용 없음) | | 
-Chapter 9 (내용 없음) | https://github.com/anvatar/welc-201507/tree/chapter09-anvatar | 2015-08-23
+Chapter 9 (내용 없음) | https://github.com/anvatar/welc-201507 | 2015-08-23
 Chapter 10 (내용 없음) | | 
 Chapter 11 (내용 없음) | | 
 Chapter 12 (내용 없음) | | 
